@@ -4,7 +4,9 @@
 ![Streamlit](https://img.shields.io/badge/streamlit-1.28+-red.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-An interactive data visualization dashboard for analyzing NBA player statistics from the 2023-2024 season. Built with Streamlit, Plotly, and Pandas to showcase data analysis and visualization skills.
+As a lifelong NBA fan, I built this interactive dashboard to analyze player statistics from the 2023-2024 season. This project allows users to explore performance metrics, compare their favorite players, and uncover insights through dynamic visualizations.
+
+Built with Streamlit, Plotly, and Pandas.
 
 ## 📊 Features
 
@@ -123,14 +125,14 @@ The dashboard analyzes 30+ top NBA players across multiple dimensions:
 | FG% | Field Goal Percentage |
 | MPG | Minutes Per Game |
 
-## 🎓 Skills Demonstrated
+## 🎓 What I Learned
 
-This project showcases:
-- **Data Analysis** - Statistical analysis and insights extraction
-- **Data Visualization** - Creating meaningful, interactive charts
-- **Python Programming** - Pandas, Plotly, Streamlit
-- **UI/UX Design** - User-friendly dashboard interface
-- **Data Storytelling** - Presenting insights clearly
+Building this project helped me develop:
+- **Data Analysis** - Working with statistical datasets and extracting insights
+- **Data Visualization** - Creating interactive, meaningful charts
+- **Python Programming** - Hands-on experience with Pandas, Plotly, and Streamlit
+- **UI/UX Design** - Building an intuitive, user-friendly interface
+- **Problem Solving** - Implementing complex features like player comparisons and dynamic filtering
 
 ## 🔮 Future Enhancements
 
@@ -159,7 +161,7 @@ This dashboard can be deployed for free on:
 - **Player Scouting** - Compare and evaluate player performance
 - **Fantasy Basketball** - Analyze player statistics for draft decisions
 - **Sports Analytics** - Study correlations between different metrics
-- **Data Visualization Portfolio** - Demonstrate data analysis skills
+- **NBA Fans** - Explore and visualize your favorite players' stats
 
 ## 🤝 Contributing
 
@@ -176,13 +178,12 @@ This project is licensed under the MIT License.
 
 **Jyyoungg**
 - GitHub: [@Jyyoungg](https://github.com/Jyyoungg)
-- Portfolio: Data Analyst
 
 ## 🙏 Acknowledgments
 
 - NBA statistics data for the 2023-2024 season
-- Built as a data analyst portfolio project
 - Streamlit for the amazing framework
+- The NBA community for inspiring this project
 
 ---
 
